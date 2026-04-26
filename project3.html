@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3 - STM32 Gas Detection and Alarm System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="project1.html">Project 1</a></li>
+            <li><a href="project2.html">Project 2</a></li>
+            <li><a href="project3.html">Project 3</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Project Section -->
+    <section class="project-page">
+
+        <h1>STM32 Gas Detection and Alarm System</h1>
+
+        <!-- Project Images -->
+        <img src="./images/project3.jpg.jpeg" alt="Project 3 Main Image" class="project-image">
+        <img src="./images/project3_2.jpg.jpeg" alt="Project 3 Extra Image" class="project-image">
+
+        <h2>Project Objective</h2>
+        <p>
+            The aim of this project was to design and implement a gas detection
+            and alarm system using the STM32F4 microcontroller. The system was
+            developed to detect elevated gas levels, trigger safety alarms,
+            and provide real-time monitoring using sensors, LEDs, a buzzer,
+            Bluetooth communication, and an I2C LCD display.
+        </p>
+
+        <h2>Working Principle</h2>
+        <p>
+            The MQ-series gas sensor produces an analog output proportional to
+            gas concentration. This signal is connected to the STM32 ADC input,
+            where the microcontroller continuously monitors gas levels.
+            Based on predefined threshold values, the system activates a buzzer
+            and red LED when unsafe gas levels are detected, while the green LED
+            remains ON during safe operating conditions. UART communication was
+            also used for Bluetooth monitoring and system diagnostics.
+        </p>
+
+        <h2>Components Used</h2>
+        <ul>
+            <li>STM32F4 Microcontroller Board</li>
+            <li>MQ-Series Gas Sensor</li>
+            <li>Buzzer</li>
+            <li>Red LED Indicator</li>
+            <li>Green LED Indicator</li>
+            <li>Bluetooth UART Module</li>
+            <li>16x2 I2C LCD Display</li>
+            <li>Breadboard</li>
+            <li>Jumper Wires</li>
+            <li>Power Supply</li>
+        </ul>
+
+        <h2>System Design</h2>
+        <p>
+            The MQ gas sensor output was connected to PA0 (ADC1 Channel 0).
+            The buzzer and LEDs were connected to PA7, PA6, and PA5 respectively.
+            The Bluetooth UART module used USART2 on PA2 and PA3.
+            The I2C LCD was configured on PB8 (SCL) and PB9 (SDA).
+            The firmware included automatic baseline calibration,
+            hysteresis-based alarm logic, and UART diagnostics for monitoring.
+        </p>
+
+        <h2>Results</h2>
+        <p>
+            The gas detection subsystem performed reliably during testing.
+            The buzzer and red LED activated only when gas concentrations
+            exceeded the calibrated threshold, while the green LED correctly
+            indicated safe environmental conditions. UART diagnostics confirmed
+            stable ADC performance. 
+        </p>
+
+        <h2>Project Insights</h2>
+        <p>
+            This project improved my understanding of embedded safety systems,
+            ADC configuration, gas sensor interfacing, UART communication,
+            I2C troubleshooting, and practical hardware debugging.
+            It also highlighted the importance of voltage compatibility,
+            pull-up resistors, and hardware verification in embedded systems.
+        </p>
+
+        <!-- 🎥 VIDEO SECTION -->
+        <h2>Project Demonstration</h2>
+
+        <button onclick="toggleVideo3()" class="btn">Watch Video</button>
+
+        <div id="video3" style="display: none; margin-top: 20px;">
+            <video width="100%" controls>
+                <source src="./videos/project3.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <h2>Downloadable Resources</h2>
+
+        <p>
+            <a href="./downloads/project3_code.zip" class="btn" download>
+                Download Source Code
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project3_circuit.pdf" class="btn" download>
+                Download Circuit Diagram
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project3_report.pdf" class="btn" download>
+                Download Documentation
+            </a>
+        </p>
+
+    </section>
+
+    <!-- SCRIPT FOR TOGGLE -->
+    <script>
+        function toggleVideo3() {
+            var v = document.getElementById("video3");
+            if (v.style.display === "none") {
+                v.style.display = "block";
+            } else {
+                v.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>

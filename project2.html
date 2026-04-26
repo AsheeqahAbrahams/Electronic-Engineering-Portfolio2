@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 - STM32 LCD Voltage Display System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="project1.html">Project 1</a></li>
+            <li><a href="project2.html">Project 2</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Project Section -->
+    <section class="project-page">
+
+        <h1>STM32 LCD Voltage Display System using I2C and ADC</h1>
+
+        <!-- Project Images -->
+        <img src="./images/project2.jpg.jpeg" alt="Project 2 Main Image" class="project-image">
+        <img src="./images/project2_2.jpg.jpeg" alt="Project 2 Extra Image" class="project-image">
+
+        <h2>Project Objective</h2>
+        <p>
+            The aim of this project was to interface a 16x2 LCD with the 
+            STM32F401RE microcontroller using I2C communication and display 
+            real-time voltage readings from a potentiometer using the ADC peripheral.
+        </p>
+
+        <h2>Working Principle</h2>
+        <p>
+            A potentiometer is connected to the ADC input pin of the STM32. 
+            The ADC continuously reads the analog voltage and converts it into 
+            digital values. The microcontroller processes these values, converts 
+            them into voltage readings, and sends the output to the 16x2 LCD 
+            through I2C communication for real-time display.
+        </p>
+
+        <h2>Components Used</h2>
+        <ul>
+            <li>STM32F401RE Microcontroller Board</li>
+            <li>16x2 LCD Display with I2C Interface</li>
+            <li>Potentiometer</li>
+            <li>Breadboard</li>
+            <li>Jumper Wires</li>
+            <li>Basic Passive Components</li>
+            <li>Power Supply</li>
+        </ul>
+
+        <h2>Results</h2>
+        <p>
+            The system successfully displayed the voltage value of the 
+            potentiometer on the LCD in real time. As the potentiometer 
+            was adjusted, the displayed voltage updated accurately and smoothly.
+        </p>
+
+        <h2>Project Insights</h2>
+        <p>
+            This project improved my understanding of I2C communication, 
+            ADC configuration, STM32CubeIDE, HAL library usage, and LCD interfacing 
+            using embedded systems programming.
+        </p>
+
+        <!-- 🎥 VIDEO SECTION -->
+        <h2>Project Demonstration</h2>
+
+        <button onclick="toggleVideo2()" class="btn">Watch Video</button>
+
+        <div id="video2" style="display: none; margin-top: 20px;">
+            <video width="100%" controls>
+                <source src="./videos/project2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <h2>Downloadable Resources</h2>
+
+        <p>
+            <a href="./downloads/project2_code.zip" class="btn" download>
+                Download Source Code
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project2_circuit.pdf" class="btn" download>
+                Download Circuit Diagram
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project2_report.pdf" class="btn" download>
+                Download Documentation
+            </a>
+        </p>
+
+    </section>
+
+    <!-- SCRIPT FOR TOGGLE -->
+    <script>
+        function toggleVideo2() {
+            var v = document.getElementById("video2");
+            if (v.style.display === "none") {
+                v.style.display = "block";
+            } else {
+                v.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>

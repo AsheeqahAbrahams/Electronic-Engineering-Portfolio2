@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 1 - Temperature and Distance Measurement System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="project1.html">Project 1</a></li>
+            <li><a href="project2.html">Project 2</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Project Section -->
+    <section class="project-page">
+
+        <h1>Microcontroller-based Temperature and Distance Measurement System</h1>
+
+        <!-- Project Images -->
+        <img src="./images/project1.jpg.jpeg" alt="Project 1 Main Image" class="project-image">
+        <img src="./images/project1_2.jpg.jpeg" alt="Project 1 Extra Image" class="project-image">
+
+        <h2>Project Objective</h2>
+        <p>
+            The aim of this project was to design and develop a 
+            microcontroller-based system capable of measuring temperature 
+            and distance accurately in real time using sensors and displaying 
+            the readings for monitoring purposes.
+        </p>
+
+        <h2>Working Principle</h2>
+        <p>
+            The system uses a temperature sensor to detect surrounding 
+            temperature and an ultrasonic sensor to measure distance. 
+            The microcontroller processes both sensor inputs and displays 
+            the measured values on the output display. This allows real-time 
+            monitoring of environmental conditions and object distance.
+        </p>
+
+        <h2>Components Used</h2>
+        <ul>
+            <li>Microcontroller Board</li>
+            <li>Temperature Sensor</li>
+            <li>Ultrasonic Sensor</li>
+            <li>LCD Display</li>
+            <li>Breadboard</li>
+            <li>Jumper Wires</li>
+            <li>Power Supply</li>
+        </ul>
+
+        <h2>Results</h2>
+        <p>
+            The system successfully measured both temperature and 
+            distance values accurately. The readings updated in real time 
+            and demonstrated stable sensor performance during testing.
+        </p>
+
+        <h2>Project Insights</h2>
+        <p>
+            This project improved my understanding of sensor interfacing, 
+            ADC principles, microcontroller programming, troubleshooting, 
+            and real-time embedded system design.
+        </p>
+
+        <!-- 🎥 VIDEO SECTION -->
+        <h2>Project Demonstration</h2>
+
+        <button onclick="toggleVideo1()" class="btn">Watch Video</button>
+
+        <div id="video1" style="display: none; margin-top: 20px;">
+            <video width="100%" controls>
+                <source src="./videos/project1.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <h2>Downloadable Resources</h2>
+
+        <p>
+            <a href="./downloads/project1_code.zip" class="btn" download>
+                Download Source Code
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project1_circuit.pdf" class="btn" download>
+                Download Circuit Diagram
+            </a>
+        </p>
+
+        <p>
+            <a href="./downloads/project1_report.pdf" class="btn" download>
+                Download Documentation
+            </a>
+        </p>
+
+    </section>
+
+    <!-- SCRIPT FOR TOGGLE -->
+    <script>
+        function toggleVideo1() {
+            var v = document.getElementById("video1");
+            if (v.style.display === "none") {
+                v.style.display = "block";
+            } else {
+                v.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
